@@ -24,7 +24,7 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>1</td>
+    <td>CFM: 1</td>
     <td align=center colspan="10">Reserved</td>
     <td align=center colspan="5">Channel Number</td>
   </tr>
@@ -58,8 +58,8 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>0</td>
-    <td>1</td>
+    <td>CFM: 0</td>
+    <td>VSM: 1</td>
     <td>Type</td>
     <td align=center colspan="13">Meta Data Block Size (MDBS)</td>
   </tr>
@@ -96,9 +96,9 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>0</td>
-    <td>1</td>
-    <td>0</td>
+    <td>CFM: 0</td>
+    <td>VSM: 1</td>
+    <td>Type: 0</td>
     <td align=center colspan="13">12</td>
   </tr>
   <tr>
@@ -173,9 +173,9 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>0</td>
-    <td>1</td>
-    <td>1</td>
+    <td>CFM: 0</td>
+    <td>VSM: 1</td>
+    <td>Type: 1</td>
     <td align=center colspan="13">1</td>
   </tr>
   <tr>
