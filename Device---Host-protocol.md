@@ -2,11 +2,187 @@
 
 ## Общие сведения
 
-Описан протокол передачи информации (преимущественно видеопотока) от прибора (тепловизор, видеокамера) к удалённому РС. Протокол описывает формат передачи информации от разных каналов прибора с возможностью их произвольного чередования. Для идентификации переключения канала в потоке данных служит специальный признак -  Channel Frame Marker (CFM). Формат передачи данных в каждом канале индивидуальный и зависит от приложения. 
+Описан протокол передачи информации (преимущественно видеопотока) от прибора (тепловизор, видеокамера) к удалённому РС. Протокол описывает формат передачи информации от разных каналов прибора с возможностью их произвольного чередования. Для идентификации переключения канала в потоке данных служит специальный признак -  Channel Frame Marker (CFM). Формат слова `CFM` представлен ниже:
+
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td align=center colspan="10">Reserved</td>
+    <td align=center colspan="5">Channel Number</td>
+  </tr>
+</table>
+
+Формат передачи данных в каждом канале индивидуальный и зависит от приложения. 
 
 В настоящий момент времени актуален только видеоканал, протокол передачи данных которого описан ниже.
 
 ## Формат передачи данных по видеоканалу
 
-* служебный блок (заголовок кадра);
-* 
+Видеопоток передаётся кадрами, сопровождаемыми служебной информацией. Для определения границы кадра используется специальный признак - Video Sync Marker (VSM):
+
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>1</td>
+    <td>Type</td>
+    <td align=center colspan="13">Meta Data Block Size (MDBS)</td>
+  </tr>
+</table>
+
+Поле `Type` обозначает тип синхропризнака: 
+
+* 0: начало кадра;
+* 1: начало строки.
+
+Поле `MDBS` определяет размер служебного заголовка, описывающего дополнительные параметры кадра и/или строки. Этот заголовок опционален и может быть опущен - в этом случае значение `MDBS` равно `0`.
+
+Формат Meta Data Block (`MDB`) индивидуален для каждого канала. Ниже приведены примеры `MDB` для кадрового и строчного синхропризнаков.
+
+Кадровый `MDB` (`MDBS` = 12) вместе с `VSM`:
+
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
+    <td align=center colspan="13">12</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Frame Number[0]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Frame Number[1]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Frame Number[2]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Frame Number[3]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[0]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[1]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[2]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[3]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[4]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[5]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[6]</td>
+  </tr>
+  <tr>
+    <td align=center colspan="8">0</td>
+    <td align=center colspan="8">Timestamp[7]</td>
+  </tr>
+</table>
+
+Строчный `MDB` (`MDBS` = 12) вместе с `VSM`:
+
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>1</td>
+    <td>1</td>
+    <td align=center colspan="13">1</td>
+  </tr>
+  <tr>
+    <td align=center colspan="4">0</td>
+    <td align=center colspan="12">Line Number</td>
+  </tr>
+</table>
+
+
+
