@@ -99,7 +99,7 @@
     <td>CFM: 0</td>
     <td>VSM: 1</td>
     <td>Type: 0</td>
-    <td align=center colspan="13">12</td>
+    <td align=center colspan="13">MDBS: 12</td>
   </tr>
   <tr>
     <td align=center colspan="8">0</td>
@@ -151,7 +151,7 @@
   </tr>
 </table>
 
-Строчный `MDB` (`MDBS` = 12) вместе с `VSM`:
+Строчный `MDB` (`MDBS` = 1) вместе с `VSM`:
 
 <table>
   <tr>
@@ -176,7 +176,7 @@
     <td>CFM: 0</td>
     <td>VSM: 1</td>
     <td>Type: 1</td>
-    <td align=center colspan="13">1</td>
+    <td align=center colspan="13">MDBS: 1</td>
   </tr>
   <tr>
     <td align=center colspan="4">0</td>
