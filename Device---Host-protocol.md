@@ -36,7 +36,7 @@
 
 ## Формат передачи данных по видеоканалу
 
-Видеопоток передаётся кадрами, сопровождаемыми служебной информацией. Для определения границы кадра используется специальный признак - Video Sync Marker (VSM):
+Видеопоток передаётся кадрами, сопровождаемыми служебной информацией. Для определения границы кадра используется специальный признак - Video Sync Tag (VST):
 
 <table>
   <tr>
@@ -59,13 +59,13 @@
   </tr>
   <tr>
     <td>CFM: 0</td>
-    <td>VSM: 1</td>
-    <td>Type</td>
+    <td>VST: 1</td>
+    <td>T</td>
     <td align=center colspan="13">Meta Data Block Size (MDBS)</td>
   </tr>
 </table>
 
-Поле `Type` обозначает тип синхропризнака: 
+Поле `T` (Type) обозначает тип синхропризнака: 
 
 * 0: начало кадра;
 * 1: начало строки.
@@ -74,7 +74,7 @@
 
 Формат Meta Data Block (`MDB`) индивидуален для каждого канала. Ниже приведены примеры `MDB` для кадрового и строчного синхропризнаков.
 
-Кадровый `MDB` (`MDBS` = 12) вместе с `VSM`:
+Кадровый `MDB` (`MDBS` = 12) вместе с `VST`:
 
 <table>
   <tr>
@@ -96,62 +96,92 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>CFM: 0</td>
-    <td>VSM: 1</td>
-    <td>Type: 0</td>
+    <td>CFM</td>
+    <td>VST</td>
+    <td>T/Data</td>
+    <td align=center colspan="13">Data</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>1</td>
+    <td align=center>0</td>
     <td align=center colspan="13">MDBS: 12</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Frame Number[0]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Frame Number[1]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Frame Number[2]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Frame Number[3]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[0]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[1]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[2]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[3]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[4]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[5]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[6]</td>
   </tr>
   <tr>
-    <td align=center colspan="8">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[7]</td>
   </tr>
 </table>
 
-Строчный `MDB` (`MDBS` = 1) вместе с `VSM`:
+Строчный `MDB` (`MDBS` = 1) вместе с `VST`:
 
 <table>
   <tr>
@@ -173,13 +203,21 @@
     <td>0</td>
   </tr>
   <tr>
-    <td>CFM: 0</td>
-    <td>VSM: 1</td>
-    <td>Type: 1</td>
+    <td>CFM</td>
+    <td>VST</td>
+    <td>T/Data</td>
+    <td align=center colspan="13">Data</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>1</td>
+    <td align=center>1</td>
     <td align=center colspan="13">MDBS: 1</td>
   </tr>
   <tr>
-    <td align=center colspan="4">0</td>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="2">x</td>
     <td align=center colspan="12">Line Number</td>
   </tr>
 </table>
