@@ -13,4 +13,50 @@
 
 ### Описание протокола
 
+В настоящее время протокол описывает только команды доступа к MMRs. Адрес регистра в протоколе является не абсолютным адресом, а смещением (индексом) регистра в структуре, описывающей MMRs.
+
+#### Запись значение в MMR
+
+##### Host -> Device
+
+ N | Data      | Value
+---|-----------|-------
+ 0 | Signature | 0x55aa
+ 1 | write_mmr | 0x0001
+ 2 | address   | 0xXXXX
+ 3 | data      | 0xXXXX
+ 4 | checksum  | 0xXXXX
+
+##### Device -> Host
+
+ N | Data      | Value
+---|-----------|-------
+ 0 | Signature | 0x55aa
+ 1 | write_mmr | 0x0001
+ 2 | address   | 0xXXXX
+ 3 | data      | 0xXXXX
+ 4 | checksum  | 0xXXXX
+
+#### Чтение значения MMR
+
+##### Host -> Device
+
+ N | Data      | Value
+---|-----------|-------
+ 0 | Signature | 0x55aa
+ 1 | read_mmr  | 0x0002
+ 2 | address   | 0xXXXX
+ 3 | checksum  | 0xXXXX
+
+##### Device -> Host
+
+ N | Data      | Value
+---|-----------|-------
+ 0 | Signature | 0x55aa
+ 1 | read_mmr  | 0x0002
+ 2 | address   | 0xXXXX
+ 3 | data      | 0xXXXX
+ 4 | checksum  | 0xXXXX
+
+
 
