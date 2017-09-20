@@ -127,13 +127,7 @@
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Number[1]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Number[2]</td>
+    <td align=center colspan="8">...</td>
   </tr>
   <tr>
     <td align=center>0</td>
@@ -151,43 +145,31 @@
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[1]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[2]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[3]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[4]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[5]</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[6]</td>
+    <td align=center colspan="8">...</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
     <td align=center colspan="8">Timestamp[7]</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
+    <td align=center colspan="8">Pixel Width</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
+    <td align=center colspan="8">Frame Size X</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="6">x</td>
+    <td align=center colspan="8">Frame Size Y</td>
   </tr>
 </table>
 
