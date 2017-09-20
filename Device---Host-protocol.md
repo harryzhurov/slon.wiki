@@ -121,55 +121,52 @@
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Number[0]</td>
+    <td align=left colspan="8">Frame Number[0]</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">...</td>
+    <td align=left colspan="8">...</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Number[3]</td>
+    <td align=left colspan="8">Frame Number[3]</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[0]</td>
+    <td align=left colspan="8">Timestamp[0]</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">...</td>
+    <td align=left colspan="8">...</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Timestamp[7]</td>
+    <td align=left colspan="8">Timestamp[7]</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Pixel Width</td>
+    <td align=center colspan="14">Frame Size X</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Size X</td>
+    <td align=center colspan="14">Frame Size Y</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="6">x</td>
-    <td align=center colspan="8">Frame Size Y</td>
+    <td align=center colspan="14">Pixel Width</td>
   </tr>
 </table>
 
@@ -210,7 +207,7 @@
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=center colspan="2">x</td>
-    <td align=center colspan="12">Line Number</td>
+    <td align=left colspan="12">Line Number</td>
   </tr>
 </table>
 
