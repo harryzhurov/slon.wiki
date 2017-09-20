@@ -168,6 +168,39 @@
     <td align=center>0</td>
     <td align=center colspan="14">Pixel Width</td>
   </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Extension Data Block 0 begin [optional]</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">...</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Extension Data Block 0 end</td>
+  </tr>
+  <tr>
+    <td align=center colspan="16">...</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Extension Data Block N begin [optional]</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">...</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Extension Data Block N end</td>
+  </tr>
 </table>
 
 Строчный `MDB` (`MDBS` = 1) вместе с `VST`:
