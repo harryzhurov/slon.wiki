@@ -278,27 +278,27 @@
   <tr>
     <td>CFT</td>
     <td>VST</td>
-    <td align=center colspan="14">Parameter Name</td>
+    <td align=left colspan="14">Parameter Name</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Exposition</td>
+    <td align=left colspan="14">Exposition</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Gain</td>
+    <td align=left colspan="14">Gain</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Control Register (CR)</td>
+    <td align=left colspan="14">Control Register (CR)</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">RESERVED</td>
+    <td align=left colspan="14">RESERVED</td>
   </tr>
 </table>
 
@@ -326,26 +326,26 @@
   <tr>
     <td>CFT</td>
     <td>VST</td>
-    <td align=center colspan="14">Parameter Name</td>
+    <td align=left colspan="14">Parameter Name</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Pulse Count</td>
+    <td align=left colspan="14">Pulse Count</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Pulse Delay</td>
+    <td align=left colspan="14">Pulse Delay</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">Response Intergation Time</td>
+    <td align=left colspan="14">Response Intergation Time</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=center colspan="14">RESERVED</td>
+    <td align=left colspan="14">RESERVED</td>
   </tr>
 </table>
