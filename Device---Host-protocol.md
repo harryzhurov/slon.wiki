@@ -252,9 +252,100 @@
 Для обеспечения требуемой гибкости, возникающей из-за разнообразия целевой конфигурации, протокол предусматривает блоки расширений в `MDB`. Блок расширения является опциональным и описывает параметры, специфичные для конкретного целевого прибора. В настоящий момент поддерживаются два блока расширений:
 
 * параметры ПЗС приёмника телевизионной (ТВ) камеры;
-* параметры импульсной лазерной фары для активно-импульсной ТВ камеры.
+* параметры активно-импульсного режима ТВ камеры.
 
 #### Блок параметров ПЗС приёмника ТВ камеры
 
-#### Блок параметров лазерной фары активно-импульсной ТВ камеры
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>CFT</td>
+    <td>VST</td>
+    <td align=center colspan="14">Parameter Name</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Exposition</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Gain</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Control Register (CR)</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">RESERVED</td>
+  </tr>
+</table>
 
+#### Блок параметров активно-импульсного режима ТВ камеры
+
+<table>
+  <tr>
+    <td>15</td>
+    <td>14</td>
+    <td>13</td>
+    <td>12</td>
+    <td>11</td>
+    <td>10</td>
+    <td>9</td>
+    <td>8</td>
+    <td>7</td>
+    <td>6</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>CFT</td>
+    <td>VST</td>
+    <td align=center colspan="14">Parameter Name</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Pulse Count</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Pulse Delay</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">Response Intergation Time</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=center colspan="14">RESERVED</td>
+  </tr>
+</table>
