@@ -118,7 +118,7 @@
     <td align=center>0</td>
     <td align=center>1</td>
     <td align=center>0</td>
-    <td align=center colspan="13">MDBS: 12</td>
+    <td align=center colspan="13">MDBS: 15+</td>
   </tr>
   <tr>
     <td align=center>0</td>
@@ -283,17 +283,17 @@
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
+    <td align=left colspan="14">Control Register (CR)</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
     <td align=left colspan="14">Exposition</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
     <td align=left colspan="14">Gain</td>
-  </tr>
-  <tr>
-    <td align=center>0</td>
-    <td align=center>0</td>
-    <td align=left colspan="14">Control Register (CR)</td>
   </tr>
   <tr>
     <td align=center>0</td>
