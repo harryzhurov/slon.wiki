@@ -39,7 +39,16 @@
 
 Компиляция осуществляется с помощью следующей команды:
 
-`compile_simlib -force -language verilog -dir <out_path> -simulator questa -simulator_exec_path /opt/cad/mentor/questasim -library unisim -family artix7 -no_ip_compile`
+```tcl
+compile_simlib -force\
+               -language verilog\
+               -dir <out_path>\
+               -simulator questa\
+               -simulator_exec_path /opt/cad/mentor/questasim\
+               -library unisim\
+               -family artix7\
+               -no_ip_compile
+```
 
 Здесь производится компиляция библиотек для конкретного семейства. Для компиляции под все семейства нужно указать значение `all`. Опцию `-family` можно использовать многократно - например, чтобы указать набор конкретных семейств.
 
@@ -51,24 +60,24 @@
 * формирует списки файлов для передачи их компилятору выбранного симулятора, помещая их в отдельные файлы в целевой директории библиотеки. Файлы является скрытыми и имеют имя по схеме `.cxl.<language>.<lib_type>.<out_lib>.<OS_platform>.cmf` - например: `.cxl.verilog.unisim.unisims_ver.lin64.cmf`;
 * формирует файл команд, выполняемых для компиляции библиотеки, также помещая его в целевую директорию библиотеки. Файл является скрытым и имеет имя по схеме `.cxl.<language>.<lib_type>.<out_lib>.<OS_platform>.cmd`;
 
-Собственно, компиляция библиотеки производится простым выполнением файла команд. Типовой файл команд выглядит так:
+Собственно, компиляция библиотеки производится простым выполнением файла команд. Типовой файл команд выглядит так (подразумевается, что путь `<questasim_path>/bin` прописан в переменную окружения `PATH`):
 ```
-01. <questasim_path>/bin/vlib <out_path>/secureip
-02. <questasim_path>/bin/vmap secureip <out_path>/func/secureip
-03. <questasim_path>/bin/vlog -source -64 -work secureip -f <out_path>/secureip/.cxl.verilog.secureip.secureip.lin64.cmf
+01. vlib <out_path>/secureip
+02. vmap secureip <out_path>/func/secureip
+03. vlog -source -64 -work secureip -f <out_path>/secureip/.cxl.verilog.secureip.secureip.lin64.cmf
 
-04. <questasim_path>/bin/vlib <out_path>/unisims_ver
-05. <questasim_path>/bin/vmap unisims_ver <out_path>/unisims_ver
-06. <questasim_path>/bin/vlog -source -64 -work unisims_ver -f <out_path>/unisims_ver/.cxl.verilog.unisim.unisims_ver.lin64.cmf
-07. <questasim_path>/bin/vlog -source -64 -sv -work unisims_ver -f <out_path>/unisims_ver/.cxl.systemverilog.unisim.unisims_ver.lin64.cmf
+04. vlib <out_path>/unisims_ver
+05. vmap unisims_ver <out_path>/unisims_ver
+06. vlog -source -64 -work unisims_ver -f <out_path>/unisims_ver/.cxl.verilog.unisim.unisims_ver.lin64.cmf
+07. vlog -source -64 -sv -work unisims_ver -f <out_path>/unisims_ver/.cxl.systemverilog.unisim.unisims_ver.lin64.cmf
 
-08. <questasim_path>/bin/vlib <out_path>/unimacro_ver
-09. <questasim_path>/bin/vmap unimacro_ver <out_path>/unimacro_ver
-10. <questasim_path>/bin/vlog -source -64 -work unimacro_ver -f <out_path>/unimacro_ver/.cxl.verilog.unimacro.unimacro_ver.lin64.cmf
+08. vlib <out_path>/unimacro_ver
+09. vmap unimacro_ver <out_path>/unimacro_ver
+10. vlog -source -64 -work unimacro_ver -f <out_path>/unimacro_ver/.cxl.verilog.unimacro.unimacro_ver.lin64.cmf
 
-11. <questasim_path>/bin/vlib <out_path>/unifast_ver
-12. <questasim_path>/bin/vmap unifast_ver <out_path>/unifast_ver
-13. <questasim_path>/bin/vlog -source -64 -work unifast_ver -f <out_path>/unifast_ver/.cxl.verilog.unifast.unifast_ver.lin64.cmf
+11. vlib <out_path>/unifast_ver
+12. vmap unifast_ver <out_path>/unifast_ver
+13. vlog -source -64 -work unifast_ver -f <out_path>/unifast_ver/.cxl.verilog.unifast.unifast_ver.lin64.cmf
 ```
 
 ***
