@@ -103,6 +103,18 @@ compile_simlib -force\
 
 ***
 
+h2. Библиотека ﻿xpm
+
+Существует ещё одна вспомогательная библиотека, на которую ссылаются некоторые модели IP ядер (в частности PCIe) - это библиотека `xpm`. В примерах от Xilinx файлы этой библиотеки компилируются без разбора, хотя нужны далеко не везде. Используемый подход - скомпилировать эти модули в отдельную библиотеку и добавить на неё мапинг как и на остальные библиотеки вендора. Для компиляции библиотеки достаточно запустить из директории, где находятся скомпилированные библиотеки вендора (например: /opt/cad/mentor/vendor/xlib/func), скрипт:
+
+```
+#!/bin/sh
+
+vlog -work xpmlib -64 -sv -O5 -mfcu \
+ $XILINX_VIVADO/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv \
+ $XILINX_VIVADO/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv \
+ $XILINX_VIVADO/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv
+```
 
 ## Использование
 
@@ -116,6 +128,7 @@ srsecureip = /opt/cad/mentor/vendor/xlib/func/secureip
 unisims_ver = /opt/cad/mentor/vendor/xlib/func/unisims_ver
 unimacro_ver = /opt/cad/mentor/vendor/xlib/func/unimacro_ver
 unifast_ver = /opt/cad/mentor/vendor/xlib/func/unifast_ver
+xpmlib = /opt/cad/mentor/vendor/xlib/func/xpmlib
 ```
 
 После этого в проектах можно ссылаться на имена библиотек по логическому имени (`-L <library-name>)`.
