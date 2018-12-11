@@ -283,22 +283,22 @@
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=left colspan="14">Control Register (CR)</td>
+    <td align=left colspan="14">Status Register (SR)</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=left colspan="14">Exposition</td>
+    <td align=left colspan="14">Integer Exposition</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=left colspan="14">Gain</td>
+    <td align=left colspan="14">Fractional Exposition</td>
   </tr>
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=left colspan="14">RESERVED</td>
+    <td align=left colspan="14">PGA</td>
   </tr>
 </table>
 
@@ -346,6 +346,11 @@
   <tr>
     <td align=center>0</td>
     <td align=center>0</td>
-    <td align=left colspan="14">RESERVED</td>
+    <td align=left colspan="14">Pulse Trim</td>
+  </tr>
+  <tr>
+    <td align=center>0</td>
+    <td align=center>0</td>
+    <td align=left colspan="14">Pulse Width</td>
   </tr>
 </table>
